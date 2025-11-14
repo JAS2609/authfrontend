@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Frontend – Next.js Authentication UI
 
-## Getting Started
+This is the frontend for the authentication system built using **Next.js (App Router)** with UI components from **shadcn/ui**.  
+It connects to an Express + MongoDB backend for authentication and authorization.
 
-First, run the development server:
+---
 
+## 🚀 Features
+- Next.js 13+ App Router
+- Signup, Login, Logout
+- Role-based routing (Admin / User)
+- Protected dashboard pages
+- Responsive UI using shadcn/ui
+- Designed for deployment on **Netlify**
+
+---
+
+## 📦 Installation
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Runs at:
+```
+https://authproj123.netlify.app
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔗 Environment Variables
 
-## Learn More
+Create `.env.local`:
 
-To learn more about Next.js, take a look at the following resources:
+```
+NEXT_PUBLIC_API_URL=https://authbackend-nne3.onrender.com
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Replace with your actual Render backend URL.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🌍 Deployment on Netlify
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push the frontend to GitHub  
+2. Go to Netlify → "Add new site" → "Import from Git"  
+3. Select your repo  
+4. Set build settings:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+Build command: npm run build
+Publish directory: .next
+```
+
+5. Add environment variable:
+
+```
+NEXT_PUBLIC_API_URL=https://your-backend.onrender.com
+```
+
+6. Deploy 🚀
+
+---
+
+
+
+## 🧪 Routes
+| Route | Purpose |
+|-------|---------|
+| `/auth/login` | Login page |
+| `/auth/signup` | Signup page |
+| `/dashboard` | User dashboard |
+| `/dashboard/admin` | Admin dashboard |
+
+---
+
+## ✔️ Tech Stack
+- Next.js  
+- TypeScript  
+- shadcn/ui  
+- Lucide Icons  
+- React Hooks  
+
+---
+
+
+# 🎉 Frontend ready to deploy!
